@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+@import url('https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap');
+
+@theme {
+  --font-serif: "Libre Baskerville", serif;
+  --font-sans: "Inter", sans-serif;
+  --color-brand-cream: #f8f5f2;
+  --color-brand-beige: #f1e7dd;
+  --color-brand-brown: #8b5e3c;
+  --color-brand-light-brown: #a67c52;
+  --color-brand-accent: #d7bba8;
+  --color-brand-pink: #f5d0d0;
+}
+
+body {
+  @apply font-sans bg-brand-cream text-gray-800 antialiased;
+}
+
+h1, h2, h3, h4 {
+  @apply font-serif text-brand-brown;
+}
+
+.nav-link {
+  @apply text-brand-brown/70 hover:text-brand-brown transition-colors font-medium text-sm tracking-widest uppercase;
+}
+
+.btn-primary {
+  @apply bg-brand-brown text-white px-8 py-3 rounded-full font-semibold transition-all hover:bg-brand-light-brown hover:shadow-lg active:scale-95 flex items-center justify-center gap-2;
+}
+
+.btn-outline {
+  @apply border-2 border-brand-brown/20 text-brand-brown px-8 py-3 rounded-full font-semibold transition-all hover:bg-brand-beige active:scale-95 flex items-center justify-center gap-2;
+}
+
+.category-pill {
+  @apply px-8 py-2 rounded-full transition-all border font-medium text-sm tracking-wide;
+}
+
+.category-pill-active {
+  @apply bg-brand-brown text-white border-brand-brown shadow-lg;
+}
+
+.category-pill-inactive {
+  @apply border-brand-beige text-brand-brown hover:bg-brand-beige;
+}
